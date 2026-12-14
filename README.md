@@ -28,3 +28,10 @@ nix develop --no-update-lock-file -c just check
 第1巻だけを生成する場合は末尾の `just check` を `just build 1` に変更する。
 出力先は `build/volume1/volume1.pdf`。
 既存の TeX 環境を使う場合や変更を監視する場合は[ビルド手順](docs/BUILD.md)を参照。
+
+## 理論設計の検討資料
+
+- [初期レビューと検証すべき問題](docs/THEORY_REVIEW.md)
+- [未決定の規約と候補](docs/CONVENTIONS.md)
+- [著者による決定の記録方法](docs/decisions/README.md)
+- [執筆順と章の依存関係](docs/ROADMAP.md)
