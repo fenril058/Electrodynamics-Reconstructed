@@ -12,6 +12,9 @@
             collection-langjapanese collection-luatex latexmk biblatex biber csquotes
           ]);
         in {
+          verification = pkgs.mkShellNoCC {
+            packages = [ (pkgs.python3.withPackages (ps: [ ps.sympy ])) ];
+          };
           default = pkgs.mkShellNoCC {
             packages = [ tex pkgs.just pkgs.poppler-utils pkgs.gnugrep ];
           };
